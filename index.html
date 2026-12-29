@@ -1,76 +1,11 @@
-<!doctype html>
-<html lang="en">
-<head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="BM3Dify — thoughtful 3D-printed gifts, playful creations and custom-made designs. We 3D-ify your imagination.">
-  <meta name="theme-color" content="#f4efe6">
-  <title>BM3Dify | We 3D-ify your imagination</title>
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="styles.css">
-</head>
-<body>
-  <div class="announcement">Made with imagination. Printed with care. <span>✳</span> Custom orders welcome</div>
-  <header class="site-header">
-    <a class="brand" href="#home" aria-label="BM3Dify home">
-      <span class="brand-mark">BM<span>3D</span>ify</span>
-      <span class="brand-tag">WE 3D-IFY YOUR IMAGINATION</span>
-    </a>
-    <button class="menu-toggle" id="menuToggle" aria-label="Open navigation" aria-expanded="false">☰</button>
-    <nav id="mainNav">
-      <a href="#shop">Shop</a><a href="#custom">Custom printing</a><a href="#story">Our story</a><a href="#contact">Contact</a>
-    </nav>
-    <button class="cart-button" id="cartOpen" aria-label="Open shopping bag">Bag <span id="cartCount">0</span></button>
-  </header>
-
-  <main>
-    <section class="hero" id="home">
-      <div class="hero-copy">
-        <p class="eyebrow">SMALL OBJECTS. BIG IMAGINATION.</p>
-        <h1>Ideas made<br><em>beautifully tangible.</em></h1>
-        <p class="hero-text">Discover thoughtful 3D-printed pieces, playful gifts and custom creations designed to make everyday moments a little more special.</p>
-        <div class="hero-actions"><a class="button button-dark" href="#shop">Explore the collection <span>↗</span></a><a class="text-link" href="#custom">Create something custom <span>→</span></a></div>
-        <div class="hero-note"><span class="note-star">✳</span><span>Designed with curiosity<br><b>Made one layer at a time.</b></span></div>
-      </div>
-      <div class="hero-art">
-        <div class="hero-orbit orbit-one"></div><div class="hero-orbit orbit-two"></div>
-        <div class="hero-product product-sculpture"><div class="sculpture-top"></div><div class="sculpture-body"></div><div class="sculpture-base"></div></div>
-        <div class="hero-sticker">MADE<br>TO MAKE<br>YOU SMILE <span>✳</span></div>
-        <div class="hero-caption">THE ART OF<br>MAKING IT YOURS</div>
-      </div>
-    </section>
-
-    <section class="trust-strip"><span>✳ Thoughtful design</span><span>✳ Made to order</span><span>✳ Personalised possibilities</span><span>✳ Printed with care</span></section>
-
-    <section class="section shop-section" id="shop">
-      <div class="section-heading"><div><p class="eyebrow">THE BM3DIFY EDIT</p><h2>Objects with <em>personality.</em></h2></div><p>Little joys, clever details and gifts worth keeping. Find your next favourite.</p></div>
-      <div class="category-row"><button class="filter active" data-filter="all">All pieces</button><button class="filter" data-filter="gifts">Gifts</button><button class="filter" data-filter="kids">For little makers</button><button class="filter" data-filter="home">Home & living</button></div>
-      <div class="product-grid" id="productGrid"></div>
-      <p class="shop-note">Every piece is produced in small batches or made to order. Colours and finishes may vary slightly.</p>
-    </section>
-
-    <section class="custom-band" id="custom">
-      <div class="custom-art"><div class="wire-cube"></div><span class="custom-spark spark-a">✳</span><span class="custom-spark spark-b">✦</span></div>
-      <div class="custom-copy"><p class="eyebrow">YOUR IDEA, OUR PRINTER</p><h2>Have something<br><em>in mind?</em></h2><p>From a name-printed keepsake to a functional part or a completely original idea, tell us what you are imagining. We’ll help bring it to life.</p><a class="button button-light" href="#contact">Start a custom request <span>↗</span></a></div>
-    </section>
-
-    <section class="section story-section" id="story">
-      <div class="story-image"><div class="story-disc"><span>IDEAS<br>INTO<br>OBJECTS</span><b>✳</b></div><p>CURIOUS BY DESIGN. MADE WITH PURPOSE.</p></div>
-      <div class="story-copy"><p class="eyebrow">A LITTLE ABOUT US</p><h2>We believe every great idea deserves to be <em>made real.</em></h2><p>BM3Dify is a creative 3D-printing brand exploring the space between imagination and everyday objects. We bring ideas to life through thoughtful design, personal touches and the magic of making.</p><a class="text-link" href="#contact">Say hello <span>→</span></a></div>
-    </section>
-
-    <section class="newsletter"><p class="eyebrow">A NOTE FROM THE MAKING DESK</p><h2>Good things are <em>taking shape.</em></h2><p>Follow our latest creations, launches and behind-the-scenes experiments.</p><a class="button button-dark" id="instagramLink" href="#" target="_blank" rel="noopener">Follow BM3Dify on Instagram ↗</a></section>
-  </main>
-
-  <footer id="contact">
-    <div class="footer-top"><div><a class="brand footer-brand" href="#home"><span class="brand-mark">BM<span>3D</span>ify</span><span class="brand-tag">WE 3D-IFY YOUR IMAGINATION</span></a><p>Imagination, made tangible.</p></div><div class="footer-links"><div><b>Explore</b><a href="#shop">Shop</a><a href="#custom">Custom printing</a><a href="#story">Our story</a></div><div><b>Get in touch</b><a id="whatsappLink" href="#" target="_blank" rel="noopener">WhatsApp</a><a id="emailLink" href="#">Email us</a><a id="footerInstagram" href="#" target="_blank" rel="noopener">Instagram</a></div></div></div>
-    <div class="footer-bottom"><span>© <span id="year"></span> BM3Dify. Made with imagination.</span><span>Designed to make you look twice. ✳</span></div>
-  </footer>
-
-  <div class="cart-overlay" id="cartOverlay" aria-hidden="true"><aside class="cart-drawer"><div class="drawer-head"><h3>Your bag <span id="drawerCount">(0)</span></h3><button id="cartClose" aria-label="Close bag">×</button></div><div id="cartItems" class="cart-items"><p class="empty-bag">Your bag is waiting for something lovely.</p></div><div class="drawer-foot"><div class="subtotal"><span>Subtotal</span><b id="cartSubtotal">₹0</b></div><p>Shipping and final confirmation will be shared when you enquire.</p><button class="button button-dark full" id="checkoutButton">Enquire on WhatsApp ↗</button></div></aside></div>
-  <div class="toast" id="toast" role="status"></div>
-  <script src="config.js"></script><script src="products.js"></script><script src="script.js"></script>
-</body>
-</html>
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#f7eee3"><title>BM3Dify | We 3D-ify your imagination</title><link rel="stylesheet" href="styles.css"></head><body>
+<div class="top">Thoughtful gifts. Beautifully 3D-printed. <span>We 3D-ify your imagination ✦</span></div>
+<header><a class="brand" href="#"><img src="assets/logo-placeholder.svg" alt="BM3Dify logo placeholder"><span><b>BM3Dify</b><small>We 3D-ify your imagination</small></span></a><button id="menu">☰</button><nav id="nav"><a href="#home">Home</a><a href="#collections">Shop</a><a href="#popular">Popular picks</a><a href="#about">Our story</a><a href="#custom">Custom printing</a><a href="#contact">Contact</a></nav><div class="tools"><input id="search" placeholder="Search products…"><button id="openCart">Bag <i id="count">0</i></button></div></header>
+<main><section class="hero" id="home"><div><label>DESIGNED TO MAKE YOU SMILE</label><h1>Small creations.<br><em>Big happiness.</em></h1><p>Discover thoughtful 3D-printed gifts, playful accessories and custom creations made to feel uniquely yours.</p><a class="btn" href="#collections">Explore collections →</a></div><div class="hero-art"><span class="toy t1">🐱</span><span class="toy t2">🧸</span><span class="toy t3">✦</span><div class="seal">MADE WITH<br><b>IMAGINATION</b></div></div></section>
+<section class="benefits"><div>✧ <b>Made with care</b><small>Thoughtful 3D prints</small></div><div>♡ <b>Made personal</b><small>Custom names & colours</small></div><div>◇ <b>Made to gift</b><small>Little things, big joy</small></div><div>☏ <b>Here to help</b><small>Friendly support</small></div></section>
+<section class="section" id="collections"><label>FIND YOUR FAVOURITE</label><h2>Shop by collection</h2><div class="categories" id="categories"><button data-cat="All" class="chosen"><span>✿</span>Bag charms & fidget toys</button><button data-cat="Gym & Fitness Gifts"><span>✦</span>Gym & fitness gifts</button><button data-cat="Personalised Keychains"><span>Aa</span>Personalised keychains</button><button data-cat="Desk & Home"><span>▤</span>Desk & home</button><button data-cat="Figurines & Collectibles"><span>♧</span>Figurines & collectibles</button><button data-cat="Business Branding & NFC"><span>⌁</span>Business branding & NFC</button></div></section>
+<section class="section products" id="popular"><label>CUSTOMER FAVOURITES</label><div class="heading"><h2>Popular picks</h2><button id="all">View all products →</button></div><p id="filter">All products</p><div class="grid" id="grid"></div><p id="empty" hidden>No matching products found.</p></section>
+<section class="custom" id="custom"><div><label>HAVE AN IDEA?</label><h2>Let's make it real.</h2><p>From a personalised keepsake to a one-of-a-kind concept, tell us what you imagine.</p></div><a class="btn light" id="quote" href="#">Request a custom quote →</a></section>
+<section class="about section" id="about"><div class="round">B<span>3</span>D</div><div><label>A LITTLE ABOUT US</label><h2>Made for your moments.</h2><p>At BM3Dify, we turn ideas into meaningful 3D-printed pieces — from playful everyday accessories to personalised gifts and business creations. Every design starts with imagination and is made with care.</p></div></section></main>
+<footer id="contact"><div><a class="brand foot" href="#"><img src="assets/logo-placeholder.svg" alt=""><span><b>BM3Dify</b><small>We 3D-ify your imagination</small></span></a><p>Small creations. Big happiness.</p></div><div><b>Explore</b><a href="#collections">Shop collections</a><a href="#custom">Custom printing</a></div><div><b>Get in touch</b><a id="wa" href="#">WhatsApp us</a><a id="mail" href="#">Email BM3Dify</a><a id="insta" href="#">Instagram</a></div><div class="copyright">© <span id="year"></span> BM3Dify. All rights reserved.</div></footer>
+<div class="shade" id="shade"></div><aside id="cart"><div class="carthead"><h2>Your bag <small id="qty">(0)</small></h2><button id="close">×</button></div><div id="items"></div><div class="total"><span>Subtotal</span><b id="subtotal">₹0</b></div><p class="note">Shipping and final details can be confirmed on WhatsApp.</p><button class="btn checkout" id="checkout">Continue on WhatsApp →</button></aside><script src="config.js"></script><script src="products.js"></script><script src="script.js"></script></body></html>
